@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>WikidataClient</AssemblyName>
+    <RootNamespace>WikidataClient</RootNamespace>
+    <!-- Ensures C# callers get clean, idiomatic types -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- JsonProvider lives here -->
+    <PackageReference Include="FSharp.Data" Version="6.4.0" />
+    <!-- Makes F# types more C#-friendly (no FSharpOption<T> leaking out) -->
+    <PackageReference Include="Microsoft.FSharp.Core.nuget" Version="*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Order matters in F# — list files top-to-bottom by dependency -->
+    <EmbeddedResource Include="wikidata-sample.json" />
+    <Compile Include="Types.fs" />
+    <Compile Include="SparqlProvider.fs" />
+    <Compile Include="WikidataQuery.fs" />
+    <Compile Include="WikidataClient.fs" />
+  </ItemGroup>
+
+</Project>

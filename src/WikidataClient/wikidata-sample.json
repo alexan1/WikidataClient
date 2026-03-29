@@ -1,0 +1,27 @@
+{
+  "head": {
+    "vars": ["item", "itemLabel", "birthDate", "birthPlaceLabel", "occupation", "occupationLabel", "description"]
+  },
+  "results": {
+    "bindings": [
+      {
+        "item":             { "type": "uri",     "value": "http://www.wikidata.org/entity/Q937" },
+        "itemLabel":        { "type": "literal", "xml:lang": "en", "value": "Albert Einstein" },
+        "description":      { "type": "literal", "xml:lang": "en", "value": "German-born theoretical physicist" },
+        "birthDate":        { "type": "literal", "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "value": "1879-03-14T00:00:00Z" },
+        "birthPlaceLabel":  { "type": "literal", "xml:lang": "en", "value": "Ulm" },
+        "occupation":       { "type": "uri",     "value": "http://www.wikidata.org/entity/Q901" },
+        "occupationLabel":  { "type": "literal", "xml:lang": "en", "value": "physicist" }
+      },
+      {
+        "item":             { "type": "uri",     "value": "http://www.wikidata.org/entity/Q1035" },
+        "itemLabel":        { "type": "literal", "xml:lang": "en", "value": "Charles Darwin" },
+        "description":      { "type": "literal", "xml:lang": "en", "value": "English naturalist and biologist" },
+        "birthDate":        { "type": "literal", "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "value": "1809-02-12T00:00:00Z" },
+        "birthPlaceLabel":  { "type": "literal", "xml:lang": "en", "value": "Shrewsbury" },
+        "occupation":       { "type": "uri",     "value": "http://www.wikidata.org/entity/Q864503" },
+        "occupationLabel":  { "type": "literal", "xml:lang": "en", "value": "biologist" }
+      }
+    ]
+  }
+}
